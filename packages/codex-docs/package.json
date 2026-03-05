@@ -41,9 +41,9 @@
 		"@wikimedia/codex-icons": "*",
 		"escape-html": "1.0.3",
 		"prism-themes": "1.9.0",
-		"prismjs": "1.29.0",
+		"prismjs": "1.30.0",
 		"svglint": "3.1.0",
-		"svgo": "3.3.2",
+		"svgo": "3.3.3",
 		"vue": "3.5.13"
 	},
 	"devDependencies": {
@@ -55,7 +55,7 @@
 		"@vue/vue3-jest": "29.2.6",
 		"autoprefixer": "10.4.20",
 		"concurrently": "9.1.2",
-		"glob": "11.0.0",
+		"glob": "12.0.0",
 		"jest": "29.7.0",
 		"jest-environment-jsdom": "29.7.0",
 		"less": "4.2.1",
@@ -64,7 +64,7 @@
 		"postcss-rtlcss": "5.6.0",
 		"ts-jest": "29.2.5",
 		"typescript": "5.7.2",
-		"vite": "6.0.7",
+		"vite": "6.4.1",
 		"vitepress": "1.1.4",
 		"vue-docgen-cli": "4.79.0",
 		"vue-tsc": "2.1.10"
